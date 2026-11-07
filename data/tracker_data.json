@@ -10,53 +10,54 @@
    "100926",
    "101626",
    "102326",
-   "103026"
+   "103026",
+   "110626A"
   ],
-  "last_edition_code": "103026",
-  "last_edition_date": "2026-10-30",
-  "updated_utc": "2026-10-31 01:38 UTC"
+  "last_edition_code": "110626A",
+  "last_edition_date": "2026-11-06",
+  "updated_utc": "2026-11-07 01:58 UTC"
  },
  "current": {
   "quarter": "Q3 2026",
-  "edition": "Oct 30, 2026",
-  "edition_url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_103026.pdf",
-  "pct_reported": 60,
+  "edition": "Nov 6, 2026",
+  "edition_url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_110626A.pdf",
+  "pct_reported": 88,
   "n_index": 500,
-  "eps_beat": 82,
+  "eps_beat": 84,
   "eps_inline": 4,
-  "eps_miss": 14,
+  "eps_miss": 12,
   "eps_beat_1y": 82,
   "eps_beat_5y": 78,
   "eps_beat_10y": 77,
-  "eps_surprise": 1.9,
+  "eps_surprise": 2.7,
   "eps_surprise_5y": 7.5,
   "eps_surprise_10y": 8.0,
-  "rev_beat": 70,
+  "rev_beat": 74,
   "rev_beat_5y": 70,
   "rev_beat_10y": 68,
-  "rev_surprise": 1.7,
+  "rev_surprise": 2.1,
   "rev_surprise_5y": 1.8,
-  "eps_growth": 30.2,
-  "rev_growth": 13.4,
-  "fy_pos": 178,
-  "fy_neg": 92,
-  "next_week": 140,
-  "next_week_dow": 3,
-  "fwd_pe": 18.7,
+  "eps_growth": 31.4,
+  "rev_growth": 14.3,
+  "fy_pos": 184,
+  "fy_neg": 85,
+  "next_week": 13,
+  "next_week_dow": 1,
+  "fwd_pe": 17.7,
   "eps_growth_qend": 29.1,
   "qend_label": "Sep 30",
-  "n_reported": 300,
+  "n_reported": 440,
   "sector_top": [
    "Health Care",
-   13.2
+   13.7
   ],
   "next_week_q": 3,
   "g_next_q": "Q4 2026",
   "sector_bottom": [
    "Communication Services",
-   -21.5
+   -24.6
   ],
-  "edition_code": "103026"
+  "edition_code": "110626A"
  },
  "season_weeks": [
   {
@@ -130,6 +131,18 @@
    "gneg": 19,
    "growth": 30.2,
    "src": "103026"
+  },
+  {
+   "date": "Nov 6",
+   "note": "",
+   "reported": "88%",
+   "eps": 84,
+   "rev": 74,
+   "surp": 2.7,
+   "gpos": 43,
+   "gneg": 32,
+   "growth": 31.4,
+   "src": "110626A"
   }
  ],
  "history": [
@@ -326,13 +339,13 @@
   },
   {
    "q": "Q3'26",
-   "beat": 82,
+   "beat": 84,
    "avg5": 78,
-   "growth": 30.2,
-   "read": "60% reported · Oct 30, 2026",
-   "src": "103026",
+   "growth": 31.4,
+   "read": "88% reported · Nov 6, 2026",
+   "src": "110626A",
    "flag": "live",
-   "last_pct": 60
+   "last_pct": 88
   }
  ],
  "pre_growth": {
@@ -537,9 +550,9 @@
   {
    "q": "Q4'26",
    "pos5": 40,
-   "pos": 28,
-   "neg": 19,
-   "src": "103026",
+   "pos": 43,
+   "neg": 32,
+   "src": "110626A",
    "live": true
   }
  ],
@@ -611,6 +624,12 @@
    "date": "2026-10-30",
    "pct": 60,
    "beat": 82
+  },
+  {
+   "q": "Q3'26",
+   "date": "2026-11-06",
+   "pct": 88,
+   "beat": 84
   }
  ]
 }
