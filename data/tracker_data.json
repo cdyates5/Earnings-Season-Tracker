@@ -14,11 +14,12 @@
    "110626A",
    "111326",
    "112026A",
-   "120426"
+   "120426",
+   "121126"
   ],
-  "last_edition_code": "120426",
-  "last_edition_date": "2026-12-04",
-  "updated_utc": "2026-12-05 03:40 UTC"
+  "last_edition_code": "121126",
+  "last_edition_date": "2026-12-11",
+  "updated_utc": "2026-12-12 11:52 UTC"
  },
  "current": {
   "quarter": "Q3 2026",
@@ -42,11 +43,11 @@
   "rev_surprise_5y": 1.8,
   "eps_growth": 32.9,
   "rev_growth": 14.6,
-  "fy_pos": 185,
-  "fy_neg": 86,
-  "next_week": 5,
+  "fy_pos": 184,
+  "fy_neg": 87,
+  "next_week": 0,
   "next_week_dow": 0,
-  "fwd_pe": 17.5,
+  "fwd_pe": 16.6,
   "eps_growth_qend": 29.1,
   "qend_label": "Sep 30",
   "n_reported": 495,
@@ -589,9 +590,9 @@
   {
    "q": "Q4'26",
    "pos5": 40,
-   "pos": 56,
-   "neg": 52,
-   "src": "120426",
+   "pos": 57,
+   "neg": 53,
+   "src": "121126",
    "live": true
   }
  ],
